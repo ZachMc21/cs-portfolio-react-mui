@@ -13,6 +13,10 @@ export const HomepageButton = styled(MuiButton)(({ }) => ({
         transform: "scale3d(1.06, 1.06, 1)",
         backgroundColor: 'primary.dark',
     },
+	"&:focus": {
+        transform: "scale3d(1.06, 1.06, 1)",
+        backgroundColor: 'primary.dark',
+	}
 }));
 
 export default HomepageButton;

@@ -3,7 +3,8 @@ import ConstructionNotice from '../../components/molecules/ConstructionNotice';
 import Footer from '../../components/molecules/Footer';
 import DocumentTitle from '../../utils/DocumentTitle';
 
-function TextRPG(isDarkTheme : boolean) {
+function TextRPG() {
+// function TextRPG(isDarkTheme : boolean) {
 
     DocumentTitle("Text RPG");
 

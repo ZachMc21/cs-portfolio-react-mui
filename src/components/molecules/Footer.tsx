@@ -13,8 +13,8 @@ interface FooterProps {
 const Footer = ( {bgColor, textColor}: FooterProps ) => {
     if(bgColor=="") {
         return (
-            <Box id="footer" sx={{ color: textColor }}>
-                <Link className="footer-nav" to="/">Return to Portfolio Homepage</Link>
+            <Box component="footer" id="footer" sx={{ color: textColor }}>
+                <Link className="footer-nav" to="/" tabIndex={0}>Return to Portfolio Homepage</Link>
                 <p className="footer-attribution">© {currentDate.getFullYear()} Zach Magloughlin. All rights reserved.</p>
             </Box>
         )

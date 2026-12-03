@@ -1,4 +1,4 @@
-import { CssBaseline, Box, Typography, ThemeProvider, Button, alpha, createTheme, useTheme } from "@mui/material";
+import { CssBaseline, Box, Typography, ThemeProvider, Button, alpha, createTheme } from "@mui/material";
 import Footer from "../../components/molecules/Footer";
 //import homeThemeLight from "../../styles/homepage/homeLight";
 //import homeThemeDark from "../../styles/homepage/homeDark";
@@ -72,41 +72,41 @@ function Homepage() {
 		<Box id="enter-site"
           sx={{ display: "flex", flexDirection: "column", justifyContent: "center",
             maxWidth: "100vw", p: 0, m: 0}}>
-      <Box id="homepage-content"
+      <Box component="main" id="homepage-content"
         sx={{ display: "flex", flexDirection: "column", justifyContent: "center", alignContent: "center" }}>
-        <Box sx={{ p: 5, py: 10, mb: 8, mt: 6, mx: 4, backgroundColor: 'primary.contrastText', opacity: 0.8 }}>
-          <Typography id="page-title" sx={{ color: "white" }}>
+        <Box component="header" sx={{ p: 5, py: 10, mb: 8, mt: 6, mx: 4, backgroundColor: 'primary.contrastText', opacity: 0.8 }}>
+          <Typography id="page-title" variant="h1" sx={{ color: "white" }}>
             Zach Magloughlin
           </Typography>
         </Box>
 
         <Box id="homepage-buttons-container" sx={{ mx: 0, mb: 10 }}>
           <Box className="home-column">
-            <Button component={Link} className="homepage-button" to="cs-portfolio" variant="contained" disableElevation
+            <Button component={Link} className="homepage-button" to="cs-portfolio" variant="contained" disableElevation tabIndex={0}
               sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
-                <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>
+                <Typography variant="h2">
                   Enter CS Portfolio
                 </Typography>
                 <DoubleArrowIcon />
             </Button>
             
-            <Button component={Link} className="homepage-button" to="photography-portfolio" variant="contained" disableElevation
+            <Button component={Link} className="homepage-button" to="photography-portfolio" variant="contained" disableElevation tabIndex={0}
               sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
-              <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>Enter Photography Portfolio</Typography>
+              <Typography variant="h2">Enter Photography Portfolio</Typography>
               <DoubleArrowIcon />
             </Button>
           </Box>
 
           <Box className="home-column">
-            <Button component={Link} className="homepage-button" to="music-database" variant="contained" disableElevation
+            <Button component={Link} className="homepage-button" to="music-database" variant="contained" disableElevation tabIndex={0}
               sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
-              <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>Enter Music Database</Typography>
+              <Typography variant="h2">Enter Music Database</Typography>
               <DoubleArrowIcon />
             </Button>
 
-            <Button component={Link} className="homepage-button" to="text-rpg" variant="contained" disableElevation
+            <Button component={Link} className="homepage-button" to="text-rpg" variant="contained" disableElevation tabIndex={0}
               sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
-              <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>Enter Text RPG</Typography>
+              <Typography variant="h2">Enter Text RPG</Typography>
               <DoubleArrowIcon />
             </Button>
           </Box>
@@ -120,7 +120,7 @@ function Homepage() {
             <Typography sx={{ fontStyle: "italic", color: alpha("#FFF", 0.9) }}>You will experience this site in {isDarkTheme ? "dark" : "light"} mode.</Typography>
                       
             <Button id="light-dark-toggle" sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}
-              onClick={changeTheme}>
+              onClick={changeTheme} tabIndex={0}>
                 <Typography sx={{ textTransform: "uppercase", color: alpha("#FFF", 0.9)}}>
                   Switch to {isDarkTheme ? 'light' : 'dark'} mode
                 </Typography>

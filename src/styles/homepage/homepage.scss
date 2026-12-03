@@ -1,19 +1,31 @@
 div#enter-site {
   background-image: url("/src/assets/backgrounds/homepage-bg.png");
+  background-color: #1e5a8c;
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-p#page-title {
+h2, p {
+  font-family: 'roboto', 'helvetica', 'arial', 'sans-serif';
+}
+
+h1#page-title {
   font-family: 'eightgon', 'sans-serif';
   font-size: 3rem;
 }
+
 a.homepage-button {
 	padding: 1rem;
 	flex-direction: column;
 	justify-content: center;
 	height: 8rem;
   width: 12rem;
+}
+a.homepage-button > h2 {
+  text-wrap: balance;
+  font-size: 1rem;
+  margin: 0;
+  margin-bottom: 0.5rem;
 }
 
 .home-column {
@@ -44,7 +56,7 @@ div#homepage-buttons-container {
 
 /* HomepageButtons layout - tablet (2-wide) */
 @media screen and (min-width: 640px) {
-  p#page-title {
+  h1#page-title {
     font-size: 3.5rem;
   }
   div#homepage-buttons-container {
@@ -65,7 +77,7 @@ div#homepage-buttons-container {
 
 /* HomepageButtons layout - laptops & desktops (4-wide) */
 @media screen and (min-width: 1024px) {
-  p#page-title {
+  h1#page-title {
     font-size: 4.5rem;
   }
   div#homepage-buttons-container {
