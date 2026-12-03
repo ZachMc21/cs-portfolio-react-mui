@@ -60,96 +60,95 @@ function Homepage() {
 	//Default to light theme
 	const [ isDarkTheme, setIsDarkTheme ] = useState(false);
 
-	// //Change the theme when the button is pressed
+	//Change the theme when the button is pressed
 	const changeTheme = () => {
 		setIsDarkTheme(!isDarkTheme);
 	};
 
 	return (
 		<ThemeProvider theme={theme}>
+    <CssBaseline enableColorScheme />
+    
 		<Box id="enter-site"
-            sx={{ display: "flex", flexDirection: "column", justifyContent: "center",
-                maxWidth: "100vw", p: 0, m: 0
-                }}>
-      <CssBaseline />
+          sx={{ display: "flex", flexDirection: "column", justifyContent: "center",
+            maxWidth: "100vw", p: 0, m: 0}}>
+      <Box id="homepage-content"
+        sx={{ display: "flex", flexDirection: "column", justifyContent: "center", alignContent: "center" }}>
+        <Box sx={{ p: 5, py: 10, mb: 8, mt: 6, mx: 4, backgroundColor: 'primary.contrastText', opacity: 0.8 }}>
+          <Typography id="page-title" sx={{ fontSize: "2.5rem", color: "white" }}>
+            Zach Magloughlin
+          </Typography>
+        </Box>
 
-				<Box id="homepage-content"
-					sx={{ display: "flex", flexDirection: "column", justifyContent: "center", alignContent: "center" }}>
-					<Box sx={{ p: 5, py: 10, mb: 8, mt: 6, mx: 4, backgroundColor: 'primary.contrastText', opacity: 0.8 }}>
-            <Typography id="page-title" sx={{ fontSize: "2.5rem", color: "white" }}>
-              Zach Magloughlin
-            </Typography>
-					</Box>
-
-					<Box id="homepage-buttons-container" sx={{ mx: 0, mb: 10 }}>
-            <Box className="home-column">
-              <Button component={Link} className="homepage-button" to="cs-portfolio" variant="contained" disableElevation
-                sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
-                  <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>
-                    Enter CS Portfolio
-                  </Typography>
-                  <DoubleArrowIcon />
-              </Button>
-              
-              <Button component={Link} className="homepage-button" to="photography-portfolio" variant="contained" disableElevation
-                sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
-                <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>Enter Photography Portfolio</Typography>
+        <Box id="homepage-buttons-container" sx={{ mx: 0, mb: 10 }}>
+          <Box className="home-column">
+            <Button component={Link} className="homepage-button" to="cs-portfolio" variant="contained" disableElevation
+              sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
+                <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>
+                  Enter CS Portfolio
+                </Typography>
                 <DoubleArrowIcon />
-              </Button>
-            </Box>
-
-            <Box className="home-column">
-              <Button component={Link} className="homepage-button" to="music-database" variant="contained" disableElevation
-                sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
-                <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>Enter Music Database</Typography>
-                <DoubleArrowIcon />
-              </Button>
-
-              <Button component={Link} className="homepage-button" to="text-rpg" variant="contained" disableElevation
-                sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
-                <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>Enter Text RPG</Typography>
-                <DoubleArrowIcon />
-              </Button>
-            </Box>
-
-					</Box> {/* end homepage buttons */}
-
-          {/* light/dark mode toggle */}
-          <Box sx={{ display: "flex", flexDirection: "column", justifyContent: "center", mb: 12 }}>
-            <Typography sx={{ fontStyle: "italic", color: alpha("#FFF", 0.8), textTransform: "uppercase", mb: "0.25rem" }}><WarningAmberIcon sx={{ fontSize: "0.85rem" }}/> Under Construction</Typography>
-            <Box sx={{ border: "0.15rem white solid", display: "flex", flexDirection: "column", flexBasis: "0", mx: "auto", px: "1rem", py: "0.5rem" }}>
-              <Typography sx={{ fontStyle: "italic", color: alpha("#FFF", 0.8) }}>You will experience this site in {isDarkTheme ? "dark" : "light"} mode.</Typography>
-                        
-              <Button sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}
-                onClick={changeTheme}>
-                              <Typography sx={{ textTransform: "uppercase", fontSize: "0.8rem", color: alpha("#FFF", 0.8)}}>
-                  Switch to {isDarkTheme ? 'light' : 'dark'} mode
-                              </Typography>
-              </Button>
-
-            {/* <Button sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}
-            onClick={changeTheme}>
-                          <Typography sx={{ textTransform: "uppercase", fontSize: "0.8rem", color: alpha("#FFF", 0.8)}}>
-              Switch to {isDarkTheme ? 'light' : 'dark'} mode
-                          </Typography>
-            </Button> */}
-          
-                      {/* <ThemeProvider theme={homeThemeDark}>
-                      <Button sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}>
-                          <Typography sx={{ textTransform: "uppercase", fontSize: "0.8rem",
-                              color: alpha("#FFF", 0.8)}}>
-                                  Switch to dark mode
-                          </Typography>
-                          <Typography sx={{ textTransform: "lowercase", fontSize: "0.75rem", color: alpha("#FFF", 0.8)
-                            }}>
-                              (under construction)
-                          </Typography>
-                      </Button>
-                      </ThemeProvider> */}
-                      
-            </Box> {/* End Under Construction container */}
+            </Button>
+            
+            <Button component={Link} className="homepage-button" to="photography-portfolio" variant="contained" disableElevation
+              sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
+              <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>Enter Photography Portfolio</Typography>
+              <DoubleArrowIcon />
+            </Button>
           </Box>
-        </Box> {/* end #homepage-content */}
+
+          <Box className="home-column">
+            <Button component={Link} className="homepage-button" to="music-database" variant="contained" disableElevation
+              sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
+              <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>Enter Music Database</Typography>
+              <DoubleArrowIcon />
+            </Button>
+
+            <Button component={Link} className="homepage-button" to="text-rpg" variant="contained" disableElevation
+              sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
+              <Typography sx={{ textWrap: 'balance', mb: "0.5rem" }}>Enter Text RPG</Typography>
+              <DoubleArrowIcon />
+            </Button>
+          </Box>
+
+        </Box> {/* end homepage buttons */}
+
+        {/* light/dark mode toggle */}
+        <Box sx={{ display: "flex", flexDirection: "column", justifyContent: "center", mb: 12 }}>
+          <Typography sx={{ fontStyle: "italic", color: alpha("#FFF", 0.8), textTransform: "uppercase", mb: "0.25rem" }}><WarningAmberIcon sx={{ fontSize: "0.85rem" }}/> Under Construction</Typography>
+          <Box sx={{ border: "0.15rem white solid", display: "flex", flexDirection: "column", flexBasis: "0", mx: "auto", px: "1rem", py: "0.5rem" }}>
+            <Typography sx={{ fontStyle: "italic", color: alpha("#FFF", 0.8) }}>You will experience this site in {isDarkTheme ? "dark" : "light"} mode.</Typography>
+                      
+            <Button sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}
+              onClick={changeTheme}>
+                            <Typography sx={{ textTransform: "uppercase", fontSize: "0.8rem", color: alpha("#FFF", 0.8)}}>
+                Switch to {isDarkTheme ? 'light' : 'dark'} mode
+                            </Typography>
+            </Button>
+
+          {/* <Button sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}
+          onClick={changeTheme}>
+                        <Typography sx={{ textTransform: "uppercase", fontSize: "0.8rem", color: alpha("#FFF", 0.8)}}>
+            Switch to {isDarkTheme ? 'light' : 'dark'} mode
+                        </Typography>
+          </Button> */}
+        
+                    {/* <ThemeProvider theme={homeThemeDark}>
+                    <Button sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}>
+                        <Typography sx={{ textTransform: "uppercase", fontSize: "0.8rem",
+                            color: alpha("#FFF", 0.8)}}>
+                                Switch to dark mode
+                        </Typography>
+                        <Typography sx={{ textTransform: "lowercase", fontSize: "0.75rem", color: alpha("#FFF", 0.8)
+                          }}>
+                            (under construction)
+                        </Typography>
+                    </Button>
+                    </ThemeProvider> */}
+                    
+          </Box> {/* End Under Construction container */}
+        </Box>
+      </Box> {/* end #homepage-content */}
 
       <Footer bgColor="" textColor={useTheme().palette.primary.main}/>
 		</Box> {/* end #enter-site */}
