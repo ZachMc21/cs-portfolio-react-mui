@@ -5,7 +5,8 @@ div#enter-site {
 }
 
 p#page-title {
-  font-size: 2.5rem;
+  font-family: 'eightgon', 'sans-serif';
+  font-size: 3rem;
 }
 a.homepage-button {
 	padding: 1rem;
@@ -17,6 +18,13 @@ a.homepage-button {
 
 .home-column {
   display: flex;
+}
+
+button#light-dark-toggle > * {
+  font-size: 0.8rem;
+}
+button#light-dark-toggle:hover, button#light-dark-toggle:hover > * {
+  opacity: 0.85;
 }
 
 /* HomepageButtons - mobile-first (1-wide) */
@@ -37,7 +45,7 @@ div#homepage-buttons-container {
 /* HomepageButtons layout - tablet (2-wide) */
 @media screen and (min-width: 640px) {
   p#page-title {
-    font-size: 3rem;
+    font-size: 3.5rem;
   }
   div#homepage-buttons-container {
     flex-direction: column;
@@ -58,7 +66,7 @@ div#homepage-buttons-container {
 /* HomepageButtons layout - laptops & desktops (4-wide) */
 @media screen and (min-width: 1024px) {
   p#page-title {
-    font-size: 4rem;
+    font-size: 4.5rem;
   }
   div#homepage-buttons-container {
     flex-direction: row;

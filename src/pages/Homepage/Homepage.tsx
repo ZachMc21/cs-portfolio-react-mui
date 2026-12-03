@@ -30,7 +30,7 @@ function Homepage() {
 						default: "#dff6f7",
 					},
 					primary: {
-						main: "#98c2c0ff",
+						main: "#98c2c0",
 						contrastText: "#0e4975",
 					},
 					secondary: {
@@ -75,7 +75,7 @@ function Homepage() {
       <Box id="homepage-content"
         sx={{ display: "flex", flexDirection: "column", justifyContent: "center", alignContent: "center" }}>
         <Box sx={{ p: 5, py: 10, mb: 8, mt: 6, mx: 4, backgroundColor: 'primary.contrastText', opacity: 0.8 }}>
-          <Typography id="page-title" sx={{ fontSize: "2.5rem", color: "white" }}>
+          <Typography id="page-title" sx={{ color: "white" }}>
             Zach Magloughlin
           </Typography>
         </Box>
@@ -115,15 +115,15 @@ function Homepage() {
 
         {/* light/dark mode toggle */}
         <Box sx={{ display: "flex", flexDirection: "column", justifyContent: "center", mb: 12 }}>
-          <Typography sx={{ fontStyle: "italic", color: alpha("#FFF", 0.8), textTransform: "uppercase", mb: "0.25rem" }}><WarningAmberIcon sx={{ fontSize: "0.85rem" }}/> Under Construction</Typography>
+          <Typography sx={{ fontStyle: "italic", color: alpha("#FFF", 0.9), textTransform: "uppercase", mb: "0.25rem" }}><WarningAmberIcon sx={{ fontSize: "0.85rem" }}/> Under Construction</Typography>
           <Box sx={{ border: "0.15rem white solid", display: "flex", flexDirection: "column", flexBasis: "0", mx: "auto", px: "1rem", py: "0.5rem" }}>
-            <Typography sx={{ fontStyle: "italic", color: alpha("#FFF", 0.8) }}>You will experience this site in {isDarkTheme ? "dark" : "light"} mode.</Typography>
+            <Typography sx={{ fontStyle: "italic", color: alpha("#FFF", 0.9) }}>You will experience this site in {isDarkTheme ? "dark" : "light"} mode.</Typography>
                       
-            <Button sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}
+            <Button id="light-dark-toggle" sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}
               onClick={changeTheme}>
-                            <Typography sx={{ textTransform: "uppercase", fontSize: "0.8rem", color: alpha("#FFF", 0.8)}}>
-                Switch to {isDarkTheme ? 'light' : 'dark'} mode
-                            </Typography>
+                <Typography sx={{ textTransform: "uppercase", color: alpha("#FFF", 0.9)}}>
+                  Switch to {isDarkTheme ? 'light' : 'dark'} mode
+                </Typography>
             </Button>
 
           {/* <Button sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}
@@ -150,7 +150,7 @@ function Homepage() {
         </Box>
       </Box> {/* end #homepage-content */}
 
-      <Footer bgColor="" textColor={useTheme().palette.primary.main}/>
+      <Footer bgColor="" textColor={alpha("#FFF", 0.9)}/>
 		</Box> {/* end #enter-site */}
 		</ThemeProvider>
 	)
