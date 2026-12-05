@@ -13,6 +13,7 @@ import NotionLogo from "../../../assets/logos/notion.svg";
 import RubyLogo from "../../../assets/logos/ruby.png";
 import JekyllLogo from "../../../assets/logos/jekyll.png";
 import SupabaseLogo from "../../../assets/logos/supabase.png";
+import WAVELogo from "../../../assets/logos/wave.png";
 
 import Portfolio2Photo1 from "../../../assets/projects/webdev-cs-portfolio_01.png";
 import Portfolio2Photo2 from "../../../assets/projects/webdev-cs-portfolio_02.png";
@@ -99,6 +100,10 @@ function ProjectsWebdev() {
                             <Box className="tech-logo-name">
                                 <Box className="tech-logo-container"><img className="tech-log-vt slide-bck-center anim-delay-9" src="https://upload.wikimedia.org/wikipedia/commons/c/c2/GitHub_Invertocat_Logo.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">GitHub Pages</Typography>
+                            </Box>
+                            <Box className="tech-logo-name">
+                                <Box className="tech-logo-container"><img className="tech-log-vt slide-bck-center anim-delay-9" src={WAVELogo} height="40" width="auto" /></Box>
+                                <Typography className="subtitle">WAVE</Typography>
                             </Box>
                         </Box>
                         <Suspense fallback={<GalleryLazyLoad />}>                        

@@ -81,7 +81,7 @@ function Homepage() {
         </Box>
 
         <Box id="homepage-buttons-container" sx={{ mx: 0, mb: 10 }}>
-          <Box className="home-column">
+          <Box className="home-row">
             <Button component={Link} className="homepage-button" to="cs-portfolio" variant="contained" disableElevation tabIndex={0}
               sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
                 <Typography variant="h2">
@@ -97,7 +97,7 @@ function Homepage() {
             </Button>
           </Box>
 
-          <Box className="home-column">
+          <Box className="home-row">
             <Button component={Link} className="homepage-button" to="music-database" variant="contained" disableElevation tabIndex={0}
               sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
               <Typography variant="h2">Enter Music Database</Typography>

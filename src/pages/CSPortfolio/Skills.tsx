@@ -214,6 +214,9 @@ function Skills() {
                                 RESTful APIs
                             </Typography>
                             <Typography className="other-skill" sx={{ color: csLight.palette.secondary.contrastText }}>
+                                Web Accessibility - WCAG2 & WAVE
+                            </Typography>
+                            <Typography className="other-skill" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 Relational database design
                             </Typography>
                             <Typography className="other-skill" sx={{ color: csLight.palette.secondary.contrastText }}>

@@ -28,14 +28,15 @@ a.homepage-button > h2 {
   margin-bottom: 0.5rem;
 }
 
-.home-column {
+.home-row {
   display: flex;
 }
 
 button#light-dark-toggle > * {
   font-size: 0.8rem;
 }
-button#light-dark-toggle:hover, button#light-dark-toggle:hover > * {
+button#light-dark-toggle:hover, button#light-dark-toggle:hover > *,
+button#light-dark-toggle:target, button#light-dark-toggle:target > * {
   opacity: 0.85;
 }
 
@@ -48,7 +49,7 @@ div#homepage-buttons-container {
   gap: 2rem;
   margin: 0 auto 5rem auto;
 }
-.home-column {
+.home-row {
   flex-direction: column;
   align-items: center;
   gap: 2rem;
@@ -67,7 +68,7 @@ div#homepage-buttons-container {
     width: 90%;
     gap: 2rem;
   }
-  .home-column {
+  .home-row {
     flex-direction: row;
     gap: 2rem;
     flex-basis: 38%;
@@ -87,7 +88,7 @@ div#homepage-buttons-container {
     width: 90%;
     gap: 2rem;
   }
-  .home-column {
+  .home-row {
     flex-direction: row;
     gap: 2rem;
     margin: 0;
