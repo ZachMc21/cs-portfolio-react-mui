@@ -13,7 +13,7 @@ import GitHubIcon from '@mui/icons-material/GitHub';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 import KeyboardArrowRightIcon from '@mui/icons-material/KeyboardArrowRight';
 import { Outlet } from 'react-router-dom';
-import NavbarCS from "../../components/organisms/navbar/NavbarCS";
+import NavbarCS from "../../components/organisms/NavbarCS";
 
 import DocumentTitle from "../../utils/DocumentTitle";
 import EmailNewTab from "../../utils/EmailNewTab";

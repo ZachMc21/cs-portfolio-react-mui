@@ -4,7 +4,7 @@ import { Box, ThemeProvider, Typography } from '@mui/material';
 import Footer from '../../components/molecules/Footer';
 
 import DocumentTitle from '../../utils/DocumentTitle';
-import NavbarCS from "../../components/organisms/navbar/NavbarCS";
+import NavbarCS from "../../components/organisms/NavbarCS";
 
 import csLight from '../../styles/csLight';
 import "../../styles/cs-portfolio/extras.scss";

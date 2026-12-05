@@ -1,7 +1,6 @@
 import { Box, Container, CssBaseline, ThemeProvider } from "@mui/material";
-import homeLight from "../../../styles/homepage/homeLight";
-import csLight from '../../../styles/csLight';
-import "./navbar_script";
+import homeLight from "../../styles/homepage/homeLight";
+import csLight from '../../styles/csLight';
 
 import HomeFilledIcon from '@mui/icons-material/HomeFilled';
 import { NavLink } from "react-router-dom";
@@ -25,14 +24,12 @@ const NavbarCS = () => {
             </Box>
 
             {/* Icon on mobile, text on desktop */}
-            <NavLink to="/cs-portfolio" className="navbar-link navbar-link-home">Return to <br /> CS Homepage</NavLink>
-            <NavLink to="/cs-portfolio" className="navbar-link navbar-icon-home">
+            <NavLink to="/cs-portfolio" className="navbar-link-home">Return to <br /> CS Homepage</NavLink>
+            <NavLink to="/cs-portfolio" className="navbar-icon-home">
                 <HomeFilledIcon></HomeFilledIcon>
             </NavLink>
 
             </ThemeProvider>
-
-            <script src="navbar_script.ts"></script>
             
         </Container>
 

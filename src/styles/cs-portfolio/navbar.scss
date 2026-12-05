@@ -11,7 +11,7 @@ div#navbar {
     text-decoration: none;
   }
 
-  a.navbar-link-active {
+  a.active {
     font-size: 1.5rem;
     font-weight: bold;
   }
@@ -30,13 +30,17 @@ div#navbar {
     height: 1rem;
     width: auto;
     color: white;
+    text-decoration: none;
     align-self: center;
   }
 
   @media screen and (min-width:768px) {
     a.navbar-link-home {
-      display: block;
       font-size: 0.9rem;
+      font-weight: 400;
+      color: white;
+      text-decoration: none;
+      display: block;
     }
 
     a.navbar-icon-home {
