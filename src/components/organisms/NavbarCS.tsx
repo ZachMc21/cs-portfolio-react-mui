@@ -12,7 +12,7 @@ const NavbarCS = () => {
 		<Container maxWidth={false} id="navbar" disableGutters sx = {{ height: "4em", width: "100%",
             display: "flex", flexDirection: "row", justifyContent: "space-between", alignItems: "center",
             p: 3,
-            backgroundColor: homeLight.palette.primary.dark, color: homeLight.palette.primary.contrastText }}>
+            backgroundColor: "#163257", color: homeLight.palette.primary.contrastText }}>
 
 			<ThemeProvider theme={csLight}>
 			<CssBaseline />

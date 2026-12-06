@@ -1,17 +1,17 @@
 
 
-body {
-  @include lightmode();
-  &.is_inverted {
-      @include darkmode();
-    }
-  @media (prefers-color-scheme: dark) {
-      @include darkmode();
-      &.is_inverted {
-          @include lightmode();
-      }
-  }
-}
+// body {
+//   @include lightmode();
+//   &.is_inverted {
+//       @include darkmode();
+//     }
+//   @media (prefers-color-scheme: dark) {
+//       @include darkmode();
+//       &.is_inverted {
+//           @include lightmode();
+//       }
+//   }
+// }
 
 /* THEMES */
 @mixin lightmode() {

@@ -1,19 +1,19 @@
+:root {
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  box-sizing: border-box;
+  font-family: 'aller', 'arial', sans-serif;
+}
+
+html, body {
+  background-image: url("/src/assets/backgrounds/cs-bg.svg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
 #cs-page {
-
-  :root {
-    margin: 0;
-    padding: 0;
-    font-size: 16px;
-    box-sizing: border-box;
-  }
-
-  html, body {
-    background-image: url("/src/assets/backgrounds/cs-bg.svg");
-    background-position: center;
-    background-size: cover;
-    background-attachment: fixed;
-  }
-
   p.cs-page-title {
     font-family: 'eightgon', 'sans-serif';
     font-size: 3rem;
@@ -23,16 +23,30 @@
     color: #4d1aab; //var(--mui-palette-secondary-main)
   }
 
-  a.section-link, a.pages-link {
+  h2 {
+    font-family: 'eightgon', 'sans-serif';
+  }
+
+  a.section-link {
+    display: flex;
     color: #4d1aab; //var(--mui-palette-secondary-main);
     text-decoration: none;
   }
-  a.section-link p {
-    font-family: 'eightgon', 'sans-serif';
+  a.section-link:hover > *, a.section-link:target > * {
+    text-decoration: underline;
   }
-  a.section-link:hover, a.pages-link:hover {
-    color: #582a84; //var(--mui-palette-secondary-dark);
-    text-decoration: #582a84 underline 0.1rem; //var(--mui-palette-secondary-dark) 
+  a.section-link > * {
+    font-family: 'eightgon', 'sans-serif';
+    font-size: 1.5rem;
+  }
+
+  a.pages-link {
+    color: #4d1aab; //var(--mui-palette-secondary-main);
+    text-decoration: none;
+  }
+  a.pages-link:hover, a.pages-link:target {
+    color: #165057;
+    text-decoration: #165057 underline 0.2rem;
   }
 
   /* MOBILE VIEW - STACK ITEMS */
@@ -79,7 +93,6 @@
   p.cs-header-subtitle {
     font-size: 1.5rem;
     text-align: center;
-    opacity: 0.6;
     font-style: italic;
   }
   div#header-links {
@@ -119,9 +132,8 @@
     justify-content: center;
     padding-bottom: 1rem;
   }
-  p#about-header {
-    font-family: 'eightgon', 'sans-serif';
-    font-size: 2.5rem;
+  h2#about-header {
+    font-size: 2.75rem;
   }
   div#about-blurb {
     border: none;
@@ -152,11 +164,16 @@
     flex-direction: row;
     flex-shrink: 1;
     align-items: center;
-    text-decoration: none;
   }
-  a.pages-link p {
-    font-family: 'eightgon', 'sans-serif';
-  }
+  // a.pages-link h2 {
+  //   font-family: 'eightgon', 'sans-serif';
+  //   text-decoration: none;
+  // }
+  // a.pages-link:hover {
+  //   h2 {
+
+  //   }
+  // }
 
   /* Skills, Projects, and Extras section */
   div#pages-overview {
@@ -213,9 +230,11 @@
       flex-direction: column;
       font-size: 3em;
     }
-    p.cs-title {
+    h1 {
+      font-family: 'eightgon', 'Georgia', serif;
       font-size: 4rem;
       text-align: left;
+      line-height: 3.85rem;
     }
     p.cs-header-subtitle {
       text-align: right;

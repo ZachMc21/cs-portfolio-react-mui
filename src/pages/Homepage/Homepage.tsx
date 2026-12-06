@@ -82,7 +82,7 @@ function Homepage() {
 
         <Box id="homepage-buttons-container" sx={{ mx: 0, mb: 10 }}>
           <Box className="home-row">
-            <Button component={Link} className="homepage-button" to="cs-portfolio" variant="contained" disableElevation tabIndex={0}
+            <Button component={Link} className="homepage-button" to="cs-portfolio" variant="contained" disableElevation 
               sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
                 <Typography variant="h2">
                   Enter CS Portfolio
@@ -90,7 +90,7 @@ function Homepage() {
                 <DoubleArrowIcon />
             </Button>
             
-            <Button component={Link} className="homepage-button" to="photography-portfolio" variant="contained" disableElevation tabIndex={0}
+            <Button component={Link} className="homepage-button" to="photography-portfolio" variant="contained" disableElevation 
               sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
               <Typography variant="h2">Enter Photography Portfolio</Typography>
               <DoubleArrowIcon />
@@ -98,13 +98,13 @@ function Homepage() {
           </Box>
 
           <Box className="home-row">
-            <Button component={Link} className="homepage-button" to="music-database" variant="contained" disableElevation tabIndex={0}
+            <Button component={Link} className="homepage-button" to="music-database" variant="contained" disableElevation 
               sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
               <Typography variant="h2">Enter Music Database</Typography>
               <DoubleArrowIcon />
             </Button>
 
-            <Button component={Link} className="homepage-button" to="text-rpg" variant="contained" disableElevation tabIndex={0}
+            <Button component={Link} className="homepage-button" to="text-rpg" variant="contained" disableElevation 
               sx={{ color: "primary.contrastText", backgroundColor: "background.default.dark"}}>
               <Typography variant="h2">Enter Text RPG</Typography>
               <DoubleArrowIcon />
@@ -120,7 +120,7 @@ function Homepage() {
             <Typography sx={{ fontStyle: "italic", color: alpha("#FFF", 0.9) }}>You will experience this site in {isDarkTheme ? "dark" : "light"} mode.</Typography>
                       
             <Button id="light-dark-toggle" sx={{ display: "flex", flexDirection: "column", mx: "auto", border: 2, borderColor: alpha("#FFF", 0.8), my: 1 }}
-              onClick={changeTheme} tabIndex={0}>
+              onClick={changeTheme} >
                 <Typography sx={{ textTransform: "uppercase", color: alpha("#FFF", 0.9)}}>
                   Switch to {isDarkTheme ? 'light' : 'dark'} mode
                 </Typography>

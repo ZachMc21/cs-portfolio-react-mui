@@ -40,10 +40,10 @@ function CSPortfolio() {
 
                     <Box id="header-top" sx = {{ mb: "2rem" }}>
                         <Box id="header-name" sx = {{ display: "flex", flexDirection: "column", alignContent: "left", gap: "1rem", py: "2rem" }}>
-                            <Typography className="cs-title" sx = {{ color: csLight.palette.secondary.contrastText, lineHeight: "3.85rem" }}>
+                            <Typography variant="h1" sx = {{ color: csLight.palette.secondary.contrastText }}>
                                 Zach
                             </Typography>
-                            <Typography className="cs-title" sx = {{ color: csLight.palette.secondary.contrastText, lineHeight: "3.85rem" }}>
+                            <Typography variant="h1" sx = {{ color: csLight.palette.secondary.contrastText }}>
                                 Magloughlin
                             </Typography>
                         </Box>
@@ -83,16 +83,16 @@ function CSPortfolio() {
       <Box id="section-links-container"
           sx = {{ display: "flex", flex: 1, flexDirection: "row", justifyContent: "space-around", pt: 5, mb: 5 }}>
         <Box className="section-links-row">
-            <Box sx = {{ display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", color: csLight.palette.primary.contrastText }}>
-                <Link className="section-link nav-link" to={{hash: "#header-container"}}>
-                    <KeyboardArrowDownIcon sx = {{ fontSize: "1.5rem" }} />
-                    <Typography sx = {{ fontSize: "1.5rem" }}>Contact</Typography>
+            <Box sx = {{ display: "flex", flexDirection: "row", justifyContent: "center", alignItems: "center", color: csLight.palette.primary.contrastText }}>
+                <Link className="section-link jump-link" to={{hash: "#header-container"}}>
+                    <KeyboardArrowDownIcon />
+                    <Typography>Contact</Typography>
                 </Link>
             </Box>
             <Box sx = {{ display: "flex", flexDirection: "row", justifyContent: "center", alignItems: "center", color: csLight.palette.primary.contrastText }}>
-                <Link className="section-link nav-link" to="#about">
-                    <KeyboardArrowDownIcon sx = {{ fontSize: "1.5rem" }} />
-                    <Typography sx = {{ fontSize: "1.5rem" }} >About Me</Typography>
+                <Link className="section-link jump-link" to="#about">
+                    <KeyboardArrowDownIcon />
+                    <Typography>About Me</Typography>
                 </Link>
             </Box>
         </Box>
@@ -103,23 +103,23 @@ function CSPortfolio() {
         <Box className="section-links-row">
           <Box sx = {{ display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center",
               color: csLight.palette.primary.contrastText }}>
-              <Link className="section-link nav-link" to="/cs-portfolio#skills">
-                  <KeyboardArrowRightIcon sx = {{ fontSize: "1.5rem" }} />
-                  <Typography sx = {{ fontSize: "1.5rem" }} >Skills</Typography>
+              <Link className="section-link nav-link" to="/cs-portfolio/skills">
+                  <KeyboardArrowRightIcon />
+                  <Typography>Skills</Typography>
               </Link>
           </Box>
           <Box sx = {{ display: "flex", flexDirection: "row", justifyContent: "center", alignItems: "center",
               color: csLight.palette.primary.contrastText }}>
-              <Link className="section-link nav-link" to="#projects">
-                  <KeyboardArrowRightIcon sx = {{ fontSize: "1.5rem" }} />
-                  <Typography sx = {{ fontSize: "1.5rem" }} >Projects</Typography>
+              <Link className="section-link nav-link" to="/cs-portfolio/projects">
+                  <KeyboardArrowRightIcon />
+                  <Typography>Projects</Typography>
               </Link>
           </Box>
           <Box sx = {{ display: "flex", flexDirection: "row", justifyContent: "center", alignItems: "center",
               color: csLight.palette.primary.contrastText }}>
-              <Link className="section-link nav-link" to="#extras">
-                  <KeyboardArrowRightIcon sx = {{ fontSize: "1.5rem" }} />
-                  <Typography sx = {{ fontSize: "1.5rem" }} >Extras</Typography>
+              <Link className="section-link nav-link" to="/cs-portfolio/extras">
+                  <KeyboardArrowRightIcon />
+                  <Typography>Extras</Typography>
               </Link>
           </Box>
         </Box> {/* End section for page jumping */}
@@ -127,7 +127,7 @@ function CSPortfolio() {
 
 				<Box id="about">
                     <Box>
-                        <Typography id="about-header" sx={{ color: csLight.palette.primary.contrastText }}>About Me</Typography>
+                        <Typography id="about-header" variant="h2" sx={{ color: csLight.palette.primary.contrastText }}>About Me</Typography>
                     </Box>
                     <Box id="about-content" sx = {{ display: "flex", flexDirection: "row", gap: 0, pb: "2rem" }}>
                         <Box id="about-blurb" sx = {{ display: "flex", flexDirection: "column", alignContent: "flex-start", flexShrink: 1, pb: "1rem",
@@ -144,7 +144,7 @@ function CSPortfolio() {
                         </Box>
                         <Box id="about-education-container" sx = {{ pl: "2rem", ml: 0 }}>
                             <Box id="about-education-text" sx = {{ pr: "1rem" }}>
-                                <img src={MinesLogo} width={200}></img>
+                                <img src={MinesLogo} width={200} alt="Colorado School of Mines text, with the reuleaux logo on the left."></img>
                                 <Typography>B.S. Computer Science</Typography>
                                 <Typography>2021 - 2025</Typography>
                             </Box>
@@ -156,7 +156,7 @@ function CSPortfolio() {
                 <Box id="pages-overview">
                     <Box id="skills-link" className="pages-overview-child"  sx = {{ color: csLight.palette.primary.contrastText, textDecorationColor: csLight.palette.primary.contrastText }}>
                         <Link className="pages-link" to="skills">
-                            <Typography>Skills</Typography>
+                            <Typography variant="h2">Skills</Typography>
                             <KeyboardArrowRightIcon />
                         </Link>
                         <Typography className="pages-text">A look at my technical and non-technical skills, <br className="line-break"/> learned through education, work, and personal projects.</Typography>
@@ -164,7 +164,7 @@ function CSPortfolio() {
 
                     <Box id="projects-link" className="pages-overview-child" sx = {{ color: csLight.palette.primary.contrastText, textDecorationColor: csLight.palette.primary.contrastText }}>
                         <Link className="pages-link" to="projects">
-                            <Typography>Projects</Typography>
+                            <Typography variant="h2">Projects</Typography>
                             <KeyboardArrowRightIcon />
                         </Link>
                             <Typography className="pages-text">A description of school, work, and personal projects I've worked on. <br className="line-break"/> Includes retrospective thougths and screenshots of the final products.</Typography>
@@ -172,7 +172,7 @@ function CSPortfolio() {
 
                     <Box id="extras-link" className="pages-overview-child" sx = {{ color: csLight.palette.primary.contrastText, textDecorationColor: csLight.palette.primary.contrastText }}>
                         <Link className="pages-link" to="extras">
-                            <Typography>Extras</Typography>
+                            <Typography variant="h2">Extras</Typography>
                             <KeyboardArrowRightIcon />
                         </Link>
                         <Typography className="pages-text">Odds and ends - extracurriculars, hobbies, and older content.</Typography>
