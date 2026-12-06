@@ -13,14 +13,18 @@ div#cs-skills-page {
   p {
     font-family: 'aller', 'sans-serif';
   }
-  p.h1 {
+  h1.cs-page-title {
+    font-size: 4rem;
+    color: #163257;
+  }
+  h2 {
     font-family: 'eightgon', 'sans-serif';
     align-self: center;
     text-transform: uppercase;
     writing-mode: tb-rl;
     font-size: 2rem;
   }
-  p.h2 {
+  h3 {
     font-family: 'eightgon', 'sans-serif';
     text-transform: uppercase;
     font-size: 1.75rem;

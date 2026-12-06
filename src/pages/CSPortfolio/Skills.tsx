@@ -40,166 +40,166 @@ function Skills() {
         <ThemeProvider theme={csLight}>
 
             <Box id="cs-skills-page">
-                <Typography className="cs-page-title">
+                <Typography className="cs-page-title" variant="h1">
                     Skills
                 </Typography>
                 <Box id="front-end-container" className="skill-section-container">
-                    <Typography className="h1 rotated" sx={{ color: csLight.palette.secondary.contrastText }}>
+                    <Typography  variant="h2" className="rotated" sx={{ color: csLight.palette.secondary.contrastText }}>
                         Front-end
                     </Typography>
                     <Box className="skill-section-parent" id="front-end" sx={{ backgroundColor: csLight.palette.secondary.light }}>
                         <Box id="front-end-core" className="skill-section-child">
-                            <Typography className="h2" sx={{ color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 Core
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/80/HTML5_logo_resized.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Javascript-shield.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src={TSLogo} width={40}/></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="HTML5 logo" src="https://upload.wikimedia.org/wikipedia/commons/8/80/HTML5_logo_resized.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="CSS3 logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="JS5 logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Javascript-shield.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="TypeScript logo" src={TSLogo} width={40}/></Box>
                             </Box>
                         </Box> {/* end #front-end-core */}
                         <Box id="front-end-frameworks" className="skill-section-child">
-                            <Typography className="h2" sx={{ color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 Frameworks
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="React logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="TailwindCSS logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #front-end-frameworks */}
                         <Box id="front-end-libraries" className="skill-section-child">
-                            <Typography className="h2" sx={{ color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 Libraries
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/9/96/Sass_Logo_Color.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/81/JQuery_logo_text.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="SASS logo" src="https://upload.wikimedia.org/wikipedia/commons/9/96/Sass_Logo_Color.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="J Query logo" src="https://upload.wikimedia.org/wikipedia/commons/8/81/JQuery_logo_text.svg" height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #front-end-libraries */}
                         <Box id="design-languages" className="skill-section-child">
-                            <Typography className="h2" sx={{ color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 Design Languages
                             </Typography>
                             <Box id="mui-logo" className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src={MUILogo} /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Material UI logo" src={MUILogo} /></Box>
                             </Box>
                         </Box> {/* end #design-languages */}
                         <Box id="build-tools" className="skill-section-child">
-                            <Typography className="h2" sx={{ color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 Build Tools & Site Generators
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src={ViteLogo} alt="" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src={JekyllLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Vite logo" src={ViteLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Jekyll logo" src={JekyllLogo} height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #build-tools */}
                     </Box>
                 </Box> {/* end #front-end */}
 
                 <Box id="back-end-container" className="skill-section-container">
-                    <Typography className="h1 rotated" sx={{ color: csLight.palette.secondary.contrastText }}>
+                    <Typography variant="h2" className="rotated" sx={{ color: csLight.palette.secondary.contrastText }}>
                         Back-end
                     </Typography>
                     <Box className="skill-section-parent" id="back-end" sx={{ backgroundColor: csLight.palette.secondary.light }}>
                         <Box id="back-end-core" className="skill-section-child">
-                            <Typography className="h2" sx={{ color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 Core
                             </Typography>
                             <Box id="back-end-core-tech" className="tech-stack-container two-rows">
                                 <Box className="tech-stack-row">
-                                    <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" height="40" width="auto" /></Box>
-                                    <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3b/PHP_Logo%2C_text_only.svg" height="40" width="auto" /></Box>
-                                    <Box className="tech-logo-container"><img className="tech-logo" src={RubyLogo} height="40" width="auto" /></Box>
+                                    <Box className="tech-logo-container"><img className="tech-logo" alt="Python logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" height="40" width="auto" /></Box>
+                                    <Box className="tech-logo-container"><img className="tech-logo" alt="PHP logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3b/PHP_Logo%2C_text_only.svg" height="40" width="auto" /></Box>
+                                    <Box className="tech-logo-container"><img className="tech-logo" alt="Ruby logo" src={RubyLogo} height="40" width="auto" /></Box>
                                 </Box>
                                 <Box className="tech-stack-row">
-                                    <Box className="tech-logo-container"><img className="tech-logo" src={JavaLogo} height="40" width="auto" /></Box>
-                                    <Box className="tech-logo-container"><img className="tech-logo" src={CPPLogo} height="40" width="auto" /></Box>
+                                    <Box className="tech-logo-container"><img className="tech-logo" alt="Java logo" src={JavaLogo} height="40" width="auto" /></Box>
+                                    <Box className="tech-logo-container"><img className="tech-logo" alt="C++ logo" src={CPPLogo} height="40" width="auto" /></Box>
                                 </Box>
                             </Box>
                         </Box> {/* end #front-end-core */}
                         <Box id="back-end-databases" className="skill-section-child">
-                            <Typography className="h2" sx={{ color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 Databases
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src={MySQLLogo} height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/38/SQLite370.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src={SupabaseLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="MySQL logo" src={MySQLLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="PostgreSQL logo" src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="SQLite logo" src="https://upload.wikimedia.org/wikipedia/commons/3/38/SQLite370.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Supabase logo" src={SupabaseLogo} height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #back-end-databses */}
                     </Box>
                 </Box> {/* end #back-end */}
                 <Box id="other-tech-container" className="skill-section-container">
-                    <Typography className="h1 rotated" sx={{ color: csLight.palette.secondary.contrastText }}>
+                    <Typography variant="h2" className="rotated" sx={{ color: csLight.palette.secondary.contrastText }}>
                         Other Technologies
                     </Typography>
                     <Box className="skill-section-parent" id="back-end" sx={{ backgroundColor: csLight.palette.secondary.light }}>
                         <Box id="version-control" className="skill-section-child">
-                            <Typography className="h2" sx={{ color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 Version control
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Git-icon-black.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c2/GitHub_Invertocat_Logo.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Git logo" src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Git-icon-black.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="GitHub logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c2/GitHub_Invertocat_Logo.svg" height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #version-control */}
                         <Box id="project-management" className="skill-section-child">
-                            <Typography className="h2" sx={{ textAlign: "left", color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ textAlign: "left", color: csLight.palette.secondary.contrastText }}>
                                 Project <br /> Management
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src={JiraLogo} height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Azure_DevOps_icon.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src={NotionLogo} height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/86/Feather-logos-trello.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Jira logo" src={JiraLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Azure DevOps logo" src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Azure_DevOps_icon.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Notion logo" src={NotionLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Trello logo" src="https://upload.wikimedia.org/wikipedia/commons/8/86/Feather-logos-trello.svg" height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #project-management */}
                         <Box id="deployment" className="skill-section-child">
-                            <Typography className="h2" sx={{ textAlign: "left", color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ textAlign: "left", color: csLight.palette.secondary.contrastText }}>
                                 Deployment
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Linux_mascot_tux.png" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src={DockerLogo} height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src={BashLogo} height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c2/GitHub_Invertocat_Logo.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Linux logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Linux_mascot_tux.png" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Docker logo" src={DockerLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="BASH logo" src={BashLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="GitHub logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c2/GitHub_Invertocat_Logo.svg" height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #deployment */}
                         <Box id="ides" className="skill-section-child">
-                            <Typography className="h2" sx={{ color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 IDEs
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Visual_Studio_Icon_2022.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Eclipse-SVG.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="VSCode logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Visual Studio logo" src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Visual_Studio_Icon_2022.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Eclipse IDE logo" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Eclipse-SVG.svg" height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #ides */}
                         <Box id="data-science" className="skill-section-child">
-                            <Typography className="h2" sx={{ textAlign: "left", color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ textAlign: "left", color: csLight.palette.secondary.contrastText }}>
                                 Data Science
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Jupyter_logo.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://matplotlib.org/3.6.0/_images/sphx_glr_logos2_002_2_0x.png" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://pandas.pydata.org/static/img/pandas_mark.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Jupyter Notebooks logo" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Jupyter_logo.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="SciKitLearn logo" src="https://matplotlib.org/3.6.0/_images/sphx_glr_logos2_002_2_0x.png" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Pandas logo" src="https://pandas.pydata.org/static/img/pandas_mark.svg" height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #data-science */}
                         <Box id="design" className="skill-section-child">
-                            <Typography className="h2" sx={{ color: csLight.palette.secondary.contrastText }}>
+                            <Typography variant="h3" sx={{ color: csLight.palette.secondary.contrastText }}>
                                 Design
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Affinity_%28App%29_Logo.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Figma logo" src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo" alt="Canva Affinity logo" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Affinity_%28App%29_Logo.svg" height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #design */}
                     </Box>
                 </Box> {/* end other technologies */}
                 <Box id="other-skills-container" className="skill-section-container">
-                    <Typography className="h1 rotated" sx={{ color: csLight.palette.secondary.contrastText }}>
+                    <Typography variant="h2" className="rotated" sx={{ color: csLight.palette.secondary.contrastText }}>
                         Other Skills
                     </Typography>
                     <Box className="skill-section-parent broad-skills" sx={{ backgroundColor: csLight.palette.secondary.light }}>
