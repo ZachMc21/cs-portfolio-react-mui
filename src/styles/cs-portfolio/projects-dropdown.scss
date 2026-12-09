@@ -6,9 +6,9 @@
   padding: 0;
 }
 
-#project-select-label {
-  z-index: -1;
-}
+// #project-select-label {
+//   z-index: -1;
+// }
 
 #project-dropdown-container {
   display: flex;
@@ -20,3 +20,17 @@ p.dropdown {
   font-size: 1.25rem;
 }
 
+div.project-dropdown-formcontrol:focus-within label {
+  color: #165057;
+}
+label#project-select-label, label#project-select-label:focus {
+  color: #165057;
+}
+
+input.cs-menu-option {
+  background-color: transparent;
+}
+
+// div#project-select ~ input {
+//   background-color: transparent;
+// }

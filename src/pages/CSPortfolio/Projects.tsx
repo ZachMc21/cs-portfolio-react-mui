@@ -24,11 +24,12 @@ function Projects() {
             <ThemeProvider theme={csLight}>
             <NavbarCS />
 
-            <Typography className="cs-page-title">
+            <Typography variant="h1" sx={{ mb: 3 }}>
                 Projects
             </Typography>
 
             <Box sx={{ display: "flex", flexDirection: "column"}}>
+                {/* <Typography sx={{ mb: 1, color: csLight.palette.primary.contrastText }}>Choose a field...</Typography> */}
                 {ProjectDropdownSelect()}
             </Box>
 

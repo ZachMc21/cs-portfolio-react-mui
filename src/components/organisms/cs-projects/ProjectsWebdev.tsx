@@ -58,8 +58,11 @@ function ProjectsWebdev() {
 
             <Box className="project-item">
                 <Box className="project-item-header">
-                    <Typography className="project-item-title">CS Portfolio v2</Typography>
-                    <Link className="project-item-link" href="/cs-portfolio"><OpenInNewIcon></OpenInNewIcon></Link>
+                    <Typography variant="h2" className="project-item-title">CS Portfolio v2</Typography>
+                    <NavLink className="project-item-link" to="/cs-portfolio">
+                        <OpenInNewIcon></OpenInNewIcon>
+                        <Typography className="subtitle">Open</Typography>
+                    </NavLink>
                 </Box>
                 <Box className="project-desc-container">
                     <Typography className="project-desc">My previous portfolio page was very basic, built quickly for the sake of having something to expand on my resume.</Typography> 
@@ -73,36 +76,36 @@ function ProjectsWebdev() {
                         <Typography>scss/sass</Typography>
                         <Typography>design</Typography>
                         <Typography>animations</Typography>
-                        <Typography>deployment to GitHub Pages</Typography>
+                        <Typography>deployment to github pages</Typography>
                     </Box>
                     <Box className="project-stack-gallery">
                         <Box className="project-stack">
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-1" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-1" alt="React logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">React</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-3" src={ViteLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-3" alt="Vite logo"  src={ViteLogo} height="40" width="auto" /></Box>
                                 <Typography className="subtitle">Vite</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-hz slide-bck-center anim-delay-5" src="https://upload.wikimedia.org/wikipedia/commons/9/96/Sass_Logo_Color.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-hz slide-bck-center anim-delay-5" alt="Sass logo"  src="https://upload.wikimedia.org/wikipedia/commons/9/96/Sass_Logo_Color.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">SASS</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-hz slide-bck-center anim-delay-7" src={MUILogo} /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-hz slide-bck-center anim-delay-7" alt="Material UI logo" src={MUILogo} /></Box>
                                 <Typography className="subtitle">Material UI</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-9" src="https://animista.net/images/animista-logo-small.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-9" alt="Animista logo" src="https://animista.net/images/animista-logo-small.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">Animista</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-log-vt slide-bck-center anim-delay-9" src="https://upload.wikimedia.org/wikipedia/commons/c/c2/GitHub_Invertocat_Logo.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-log-vt slide-bck-center anim-delay-9" alt="GitHub logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c2/GitHub_Invertocat_Logo.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">GitHub Pages</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-log-vt slide-bck-center anim-delay-9" src={WAVELogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-log-vt slide-bck-center anim-delay-9" alt="Wave logo" src={WAVELogo} height="40" width="auto" /></Box>
                                 <Typography className="subtitle">WAVE</Typography>
                             </Box>
                         </Box>
@@ -115,8 +118,8 @@ function ProjectsWebdev() {
 
             <Box className="project-item">
                 <Box className="project-item-header">
-                    <Typography className="project-item-title">Omnia WorkSpace</Typography>
-                    <Link className="project-item-link" href="https://omniaworkspace.com" target="_blank" rel="noopener noreferrer"><OpenInNewIcon></OpenInNewIcon></Link>
+                    <Typography variant="h2" className="project-item-title">Omnia WorkSpace</Typography>
+                    {/* <Link className="project-item-link" href="https://omniaworkspace.com" target="_blank" rel="noopener noreferrer"><OpenInNewIcon></OpenInNewIcon></Link> */}
                 </Box>
                 <Box className="project-desc-container">
                     <Typography className="project-desc">As a web developer intern for Omnia WorkSpace, I helped rebuild their website from the ground up.</Typography>
@@ -131,23 +134,23 @@ function ProjectsWebdev() {
                     <Box className="project-stack-gallery">
                         <Box className="project-stack">
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-1" src="https://upload.wikimedia.org/wikipedia/commons/8/82/Devicon-html5-plain.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-1" alt="HTML5 logo" src="https://upload.wikimedia.org/wikipedia/commons/8/82/Devicon-html5-plain.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">HTML5</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-3" src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-3" alt="CSS3 logo" src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">CSS3</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-5" src={TSLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-5" alt="TypeScript logo" src={TSLogo} height="40" width="auto" /></Box>
                                 <Typography className="subtitle">TypeScript</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-7" src={NotionLogo} /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-7" alt="Notion logo" src={NotionLogo} /></Box>
                                 <Typography className="subtitle">Notion</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-hz slide-bck-center anim-delay-9" src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Azure_DevOps_icon.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-hz slide-bck-center anim-delay-9" alt="Azure Dev Ops logo" src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Azure_DevOps_icon.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">Azure DevOps</Typography>
                             </Box>
                         </Box>
@@ -161,7 +164,7 @@ function ProjectsWebdev() {
 
             <Box className="project-item">
                 <Box className="project-item-header">
-                    <Typography className="project-item-title">High Grade Website Maintenance</Typography>
+                    <Typography variant="h2" className="project-item-title">High Grade Website Maintenance</Typography>
                     <Box className="link-container">
                         <Link className="project-item-link" href="https://highgrade.mines.edu/" target="_blank" rel="noopener noreferrer">
                             <OpenInNewIcon></OpenInNewIcon>
@@ -189,15 +192,15 @@ function ProjectsWebdev() {
                     <Box className="project-stack-gallery">
                         <Box className="project-stack">
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-1" src={RubyLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-1" alt="Ruby logo" src={RubyLogo} height="40" width="auto" /></Box>
                                 <Typography className="subtitle">Ruby 2.8</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-hz slide-bck-center anim-delay-3" src={JekyllLogo} height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-hz slide-bck-center anim-delay-3" alt="Jekyll logo" src={JekyllLogo} height="40" width="auto" /></Box>
                                 <Typography className="subtitle">Jekyll 3</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-5" src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Linux_mascot_tux.png" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-5" alt="Linux logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Linux_mascot_tux.png" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">Linux deployment</Typography>
                             </Box>
                         </Box>
@@ -210,8 +213,11 @@ function ProjectsWebdev() {
 
             <Box className="project-item">
                 <Box className="project-item-header">
-                    <Typography className="project-item-title">CS Portfolio v1</Typography>
-                    <Link className="project-item-link" href="https://zachmc21.github.io" target="_blank" rel="noopener noreferrer"><OpenInNewIcon></OpenInNewIcon></Link>
+                    <Typography variant="h2" className="project-item-title">CS Portfolio v1</Typography>
+                    <Link className="project-item-link" href="https://zachmc21.github.io" target="_blank" rel="noopener noreferrer">
+                        <OpenInNewIcon></OpenInNewIcon>
+                        <Typography className="subtitle">Open GitHub repo</Typography>
+                    </Link>
                 </Box>
                 <Box className="project-desc-container">
                     <Typography className="project-desc">I put together a quick-and-dirty website to complement my resume.</Typography>
@@ -227,15 +233,15 @@ function ProjectsWebdev() {
                     <Box className="project-stack-gallery">
                         <Box className="project-stack">
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-1" src="https://upload.wikimedia.org/wikipedia/commons/8/80/HTML5_logo_resized.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-1" alt="HTML5 logo" src="https://upload.wikimedia.org/wikipedia/commons/8/80/HTML5_logo_resized.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">HTML5</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-3" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-3" alt="CSS3 logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">CSS3</Typography>
                             </Box>
                             <Box className="tech-logo-name">
-                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-5" src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Javascript-shield.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-5" alt="Java Script logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Javascript-shield.svg" height="40" width="auto" /></Box>
                                 <Typography className="subtitle">JavaScript</Typography>
                             </Box>
                         </Box>
@@ -248,7 +254,7 @@ function ProjectsWebdev() {
 
             <Box className="project-item">
                 <Box className="project-item-header">
-                    <Typography className="project-item-title">Modyfi Web Print</Typography>
+                    <Typography variant="h2" className="project-item-title">Modyfi Web Print</Typography>
                 </Box>
                 <Box className="project-desc-container">
                     <Typography className="project-desc">As part of summer field session (CSCI370), myself and three others worked to develop a web store for Modyfi Print.</Typography>
@@ -256,7 +262,7 @@ function ProjectsWebdev() {
                 </Box>
                 <Box className="project-skills-gallery-container">
                     <Box className="project-skills">
-                        <Typography>designing from a Figma document</Typography>
+                        <Typography>designing from a figma document</Typography>
                         <Typography>database design</Typography>
                         <Typography>database buckets</Typography>
                         <Typography>api integration</Typography>
@@ -265,15 +271,15 @@ function ProjectsWebdev() {
                     </Box>
                     <Box className="project-stack project-stack-hz">
                         <Box className="tech-logo-name">
-                            <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-5" src={TSLogo} height="40" width="auto" /></Box>
+                            <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-5" alt="Type Script logo" src={TSLogo} height="40" width="auto" /></Box>
                             <Typography className="subtitle">TypeScript</Typography>
                         </Box>
                         <Box className="tech-logo-name">
-                            <Box className="tech-logo-container"><img className="tech-logo-hz slide-bck-center anim-delay-3" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" height="40" width="auto" /></Box>
+                            <Box className="tech-logo-container"><img className="tech-logo-hz slide-bck-center anim-delay-3" alt="Tailwind CSS logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" height="40" width="auto" /></Box>
                             <Typography className="subtitle">Tailwind CSS</Typography>
                         </Box>
                         <Box className="tech-logo-name">
-                            <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-5" src={SupabaseLogo} height="40" width="auto" /></Box>
+                            <Box className="tech-logo-container"><img className="tech-logo-vt slide-bck-center anim-delay-5" alt="Supabase logo" src={SupabaseLogo} height="40" width="auto" /></Box>
                             <Typography className="subtitle">Supabase</Typography>
                         </Box>
                     </Box>

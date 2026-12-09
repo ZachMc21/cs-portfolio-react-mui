@@ -8,6 +8,12 @@ div#height-wrapper {
   /* window height - navbar height - footer height */
   /* I think there's a better way to do this */
   min-height: calc(100vh - 16px - 42px);
+
+  h1 {
+    font-size: 4rem;
+    text-align: center;
+    color: #163257;
+  }
 }
 
 #project-dropdown-formcontrol {

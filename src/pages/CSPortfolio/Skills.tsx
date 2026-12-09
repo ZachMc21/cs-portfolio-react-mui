@@ -64,8 +64,8 @@ function Skills() {
                                 Frameworks
                             </Typography>
                             <Box className="tech-stack-container">
-                                <Box className="tech-logo-container"><img className="tech-logo" alt="React logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" height="40" width="auto" /></Box>
-                                <Box className="tech-logo-container"><img className="tech-logo" alt="TailwindCSS logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo contrast-bg" alt="React logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" height="40" width="auto" /></Box>
+                                <Box className="tech-logo-container"><img className="tech-logo contrast-bg" alt="TailwindCSS logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" height="40" width="auto" /></Box>
                             </Box>
                         </Box> {/* end #front-end-frameworks */}
                         <Box id="front-end-libraries" className="skill-section-child">

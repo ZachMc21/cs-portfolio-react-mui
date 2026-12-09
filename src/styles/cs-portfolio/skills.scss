@@ -134,6 +134,12 @@ div#cs-skills-page {
     width: auto;
   }
 
+  .contrast-bg {
+    padding: 0.5rem 0.75rem;
+    background-color: #163257c8;
+    border-radius: 0.25rem;
+  }
+
   .tech-stack-container.two-rows {
     flex-direction: row;
     gap: 1.5rem;

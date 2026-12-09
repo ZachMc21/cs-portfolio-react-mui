@@ -17,7 +17,7 @@ const ConstructionNotice = ({ title }: ConstructionProps) => {
 
 			<Box className="construction-notice">
 				<ConstructionIcon sx={{ fontSize: "6rem" }} />
-				<h1 style = {{ marginBottom: 0 }}>{title}</h1>
+				<h1 style = {{ marginBottom: 0, fontSize: "3rem" }}>{title}</h1>
 				<p style={{ marginBottom: "2rem" }}>This page is under construction. <br /> Check back later!</p>
 				<BackButton />
 			</Box>
