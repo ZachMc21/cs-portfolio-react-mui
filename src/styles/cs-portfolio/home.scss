@@ -14,11 +14,10 @@ html, body {
 }
 
 #cs-page {
-  p.cs-page-title {
+  h1 {
     font-family: 'eightgon', 'sans-serif';
     font-size: 3rem;
     align-self: center;
-    margin-bottom: 1rem;
     padding: 0;
     color: #4d1aab; //var(--mui-palette-secondary-main)
   }
@@ -231,9 +230,9 @@ html, body {
       font-size: 3em;
     }
     h1 {
+      align-self: flex-start;
       font-family: 'eightgon', 'Georgia', serif;
       font-size: 4rem;
-      text-align: left;
       line-height: 3.85rem;
     }
     p.cs-header-subtitle {

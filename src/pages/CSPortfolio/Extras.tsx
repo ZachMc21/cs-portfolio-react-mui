@@ -56,12 +56,12 @@ function Extras() {
 				</Typography>
 
 				<Box className="extras-category">
-					<Typography className="h1 rotated">Certificates</Typography>
+					<Typography variant="h2" className="rotated">Certificates</Typography>
 					<Box className="extras-content">
 						<Box className="extras-img-text">
 							<img src={DatacampLogo} height="50" width="auto"></img>
 							<Box className="extras-text">
-								<Typography className="h2">Datacamp</Typography>
+								<Typography className="h3">Datacamp</Typography>
 								<Typography className="subtitle">Introduction to SQL</Typography>
 								<Typography className="subtitle">Intermediate SQL</Typography>
 							</Box>
@@ -70,7 +70,7 @@ function Extras() {
 							<a className="extras-img-text" href="https://www.hackerrank.com/profile/ZachMc21">
 								<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Cib-hackerrank_%28CoreUI_Icons_v1.0.0%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" height="50" width="auto"></img>
 								<Box className="extras-text">
-									<Typography className="h2">HackerRank</Typography>
+									<Typography className="h3">HackerRank</Typography>
 									<Typography className="subtitle">Coming soon</Typography>
 								</Box>
 							</a>
@@ -79,7 +79,7 @@ function Extras() {
 							<a className="extras-img-text" href="https://www.freecodecamp.org/Zach-Mc-21">
 								<img src={FreeCodeCampLogo} height="50" width="auto"></img>
 								<Box className="extras-text">
-									<Typography className="h2">FreeCodeCamp</Typography>
+									<Typography className="h3">FreeCodeCamp</Typography>
 									<Typography className="subtitle">Coming soon</Typography>
 								</Box>
 							</a>
@@ -88,15 +88,15 @@ function Extras() {
 				</Box>
 
 				<Box className="extras-category">
-					<Typography className="h1 rotated">Extracurriculars</Typography>
+					<Typography variant="h2" className="rotated">Extracurriculars</Typography>
 					<Box className="extras-content">
 						<Box className="extras-img-text">
 							<a className="extras-img-text" href="highgrade.mines.edu">
 								<img src={HighGradeLogo} height="50" width="auto" ></img>
 								
 								<Box className="extras-text">
-									<Typography className="h2">High Grade</Typography>
-									<Typography className="h2">CSM Journal of the Arts</Typography>
+									<Typography className="h3">High Grade</Typography>
+									<Typography className="h3">CSM Journal of the Arts</Typography>
 									<Typography className="subtitle">Webmaster</Typography>
 									<Typography className="subtitle">Jury member</Typography>
 									<Typography className="subtitle">Contributor</Typography>
@@ -104,34 +104,34 @@ function Extras() {
 							</a>
 						</Box>
 						<Box className="extras-text">
-							<Typography className="h2">Concert Band</Typography>
+							<Typography className="h3">Concert Band</Typography>
 							<Typography className="subtitle">Flute</Typography>
 						</Box>
 						<Box className="extras-text">
-							<Typography className="h2">Pyrotechnics Club</Typography>
+							<Typography className="h3">Pyrotechnics Club</Typography>
 							<Typography className="subtitle">Member</Typography>
 						</Box>
 						<Box className="extras-text">
-							<Typography className="h2">Fiber Arts Club</Typography>
+							<Typography className="h3">Fiber Arts Club</Typography>
 							<Typography className="subtitle">Member</Typography>
 						</Box>
 						<Box className="extras-text">
-							<Typography className="h2">Creative Arts Club</Typography>
+							<Typography className="h3">Creative Arts Club</Typography>
 							<Typography className="subtitle">Member</Typography>
 						</Box>
 					</Box>
 				</Box>
 
 				<Box className="extras-category">
-					<Typography className="h1 rotated">Hobbies</Typography>
+					<Typography variant="h2" className="rotated">Hobbies</Typography>
 					<Box className="extras-content">
-						<Typography className="h2">Cross stitch</Typography>
-						<Typography className="h2">Crochet</Typography>
-						<NavLink to="/photography-portfolio"> <Typography className="h2">Photography</Typography> </NavLink>
-						<Typography className="h2">Digital painting</Typography>
-						<Typography className="h2">Fiction writing</Typography>
+						<Typography className="h3">Cross stitch</Typography>
+						<Typography className="h3">Crochet</Typography>
+						<NavLink to="/photography-portfolio"> <Typography className="h3">Photography</Typography> </NavLink>
+						<Typography className="h3">Digital painting</Typography>
+						<Typography className="h3">Fiction writing</Typography>
 						<Box className="extras-text">
-							<Typography className="h2">Traditional art</Typography>
+							<Typography className="h3">Traditional art</Typography>
 							<Box className="subtitle-hz">
 								<Typography className="subtitle">graphite</Typography>
 								<Typography className="subtitle">acrylic</Typography>
@@ -146,18 +146,18 @@ function Extras() {
 				</Box>
 				
 				<Box className="extras-category">
-					<Typography className="h1 rotated">High School</Typography>
+					<Typography variant="h2" className="rotated">High School</Typography>
 					<Box className="extras-content">
 						<Box className="extras-img-text">
 							<img src={CyberPatriotLogo} height="50px" width="auto"></img>
 							<Box className="extras-text">
-								<Typography className="h2">AFA CyberPatriot</Typography>
+								<Typography className="h3">AFA CyberPatriot</Typography>
 								<Typography className="subtitle">Grades 8th-12th</Typography>
 								<Typography className="subtitle">Seasons IX-XIII</Typography>
 							</Box>
 						</Box>
 						<Box className="extras-text">
-							<Typography className="h2">National Science Bowl</Typography>
+							<Typography className="h3">National Science Bowl</Typography>
 							<Typography className="subtitle">Grades 7th-8th, 11th-12th</Typography>
 						</Box>
 					</Box>

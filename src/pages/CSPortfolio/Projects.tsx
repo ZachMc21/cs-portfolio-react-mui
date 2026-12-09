@@ -19,7 +19,6 @@ function Projects() {
 
 	return (
 		<Container maxWidth={false} id="cs-portfolio-projects" sx={{ pt: 12 }} >
-        <Box id="height-wrapper">
                 
             <ThemeProvider theme={csLight}>
             <NavbarCS />
@@ -39,7 +38,6 @@ function Projects() {
             <ProjectsGamedev />
             
             </ThemeProvider>
-        </Box>
 
         <Footer bgColor="" textColor="csLight.palette.secondary.contrastText" />
       

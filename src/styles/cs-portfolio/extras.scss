@@ -7,13 +7,23 @@
   gap: 1rem;
   margin-bottom: 3rem;
 
-  p.title {
+  h1 {
     font-family: 'eightgon', 'sans-serif';
-    font-size: 3rem;
-    align-self: center;
+    font-size: 4rem;
+    text-align: center;
+    color: #163257;
     margin-bottom: 1rem;
   }
 
+  h2.rotated {
+    font-family: "eightgon", "sans-serif";
+    align-self: center;
+    text-transform: uppercase;
+    font-size: 2rem;
+    writing-mode: tb-rl;
+    margin-bottom: 0;
+    color: #4d1aab;
+  }
 }
 
 div.extras-category {
@@ -21,7 +31,7 @@ div.extras-category {
   flex-direction: row;
   margin-right: 1rem;
   
-  p.h1 {
+  h1 {
     font-family: 'eightgon', 'sans-serif';
     align-self: center;
     text-transform: uppercase;
@@ -30,10 +40,11 @@ div.extras-category {
     color: cs.$secondary-text;
   }
 
-  p.rotated {
+  h2.rotated {
     rotate: -180deg;
     text-wrap: nowrap;
     padding: 1rem;
+    padding-left: 0;
   }
 }
 
@@ -72,7 +83,7 @@ div.extras-content {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 1rem;
+  gap: 0.5rem;
 }
 div.extras-text {
   display: flex;
@@ -94,6 +105,14 @@ div.extras-text {
 @media screen and (min-width: 768px) {
   div.extras-content {
     column-gap: 5rem;
+  }
+
+  p.rotated {
+    padding: 1rem;
+  }
+  
+  .extras-img-text {
+    gap: 1rem;
   }
 }
 

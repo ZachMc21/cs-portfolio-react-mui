@@ -1,13 +1,9 @@
 @use "variables" as cs;
 @forward "main";
 
-
-div#height-wrapper {
-  display: flex;
-  flex-direction: column;
-  /* window height - navbar height - footer height */
-  /* I think there's a better way to do this */
-  min-height: calc(100vh - 16px - 42px);
+div#cs-portfolio-projects {
+  min-height: 100vh;
+  margin-bottom: 0;
 
   h1 {
     font-size: 4rem;

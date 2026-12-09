@@ -7,7 +7,7 @@ div#cs-skills-page {
   flex-direction: column;
   margin: 0 1rem;
   gap: 1rem;
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
   
   /* General styling */
   p {
@@ -21,22 +21,12 @@ div#cs-skills-page {
     font-family: 'eightgon', 'sans-serif';
     align-self: center;
     text-transform: uppercase;
-    writing-mode: tb-rl;
     font-size: 2rem;
   }
   h3 {
     font-family: 'eightgon', 'sans-serif';
     text-transform: uppercase;
     font-size: 1.75rem;
-    text-wrap: nowrap;
-  }
-  p.other-skill {
-    font-size: 1.5rem;
-  }
-
-  .rotated {
-    rotate: -180deg;
-    text-wrap: nowrap;
   }
 
   .contrast-bg {
@@ -46,58 +36,57 @@ div#cs-skills-page {
   }
 }
 
+/*  MOBILE STYLES */
+h2 {
+  margin-bottom: 1rem;
+}
+h3 {
+  text-align: left;
+  text-wrap: wrap;
+}
 div.skill-section-container {
-  display: flex;
-  flex-direction: row;
-  justify-content: flex-start;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 100%;
 }
-.skill-section-parent {
+div.skill-section-parent {
   display: flex;
   flex-direction: column;
-  flex-grow: 1;
-  flex-shrink: 1;
-  padding: 1rem;
-  gap: 1.75rem;
-  margin-right: 1rem;
+  gap: 1.5rem;
+  padding: 2rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1;
+  width: 100%;
 }
-.skill-section-child {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-}
-.tech-stack-container {
-  display: flex;
-  flex-direction: row;
-  justify-content: flex-end;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
-.tech-stack-container.two-rows {
+div.skill-section-child {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 1rem;
+  align-items: flex-start;
+  padding-bottom: 1rem;
 }
-.tech-stack-row {
+div.tech-stack-container {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  max-width: 100%;
+}
+div.tech-stack-container.two-rows {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
+}
+div.tech-stack-row {
+  display: flex;
+  flex-direction: row;
   gap: 1rem;
 }
-
+div.tach-stack-container {
+  flex-wrap: wrap;
+}
 img.tech-logo {
   height: 40px;
   width: auto;
-}
-
-p.other-skill {
-  font-size: 1.25rem;
 }
 
 div.broad-skill-container {
@@ -106,7 +95,13 @@ div.broad-skill-container {
   flex-wrap: wrap;
   column-gap: 3rem;
   row-gap: 1rem;
+  padding-bottom: 1rem;
+
+  p.other-skill {
+    font-size: 1.25rem;
+  }
 }
+
 
 /* Tablets and desktop */
 @media screen and (min-width: 768px) {
@@ -114,38 +109,78 @@ div.broad-skill-container {
     font-size: 18px;
   }
 
-  p.h2 {
-    font-size: 1.75rem;
-  }
-
-  .skill-section-parent {
-    padding: 2rem 3rem 2rem 2rem;
-  }
-
-  .tech-stack-container {
-    gap: 2rem;
-  }
-
-  .tech-stack-container.two-rows {
-    flex-direction: row;
-    gap: 1.5rem;
-  }
-
   img.tech-logo {
     height: 60px;
     width: auto;
   }
+
+  h2.rotated {
+    margin-bottom: 0;
+    font-size: 1.75rem;
+    writing-mode: tb-rl;
+  }
+  h3 {
+    text-wrap: nowrap;
+  }
+  .rotated {
+    rotate: -180deg;
+    text-wrap: nowrap;
+  }
+
+  div.skill-section-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  div.skill-section-parent {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    padding: 2rem 3rem 2rem 2rem;
+    gap: 1.75rem;
+    margin-right: 1rem;
+  }
+  div.skill-section-child {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  div.tech-stack-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  div.tech-stack-container.two-rows {
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  div.tech-stack-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  p.other-skill {
+    font-size: 1.5rem;
+  }
 }
 
+/* EXTRA-WIDE SCREENS */
 @media screen and (min-width: 1200px) {
+  div#skills-page {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
   br {
     display: none;
   }
-
-  // .broad-skills {
-  //   padding-top: 3rem;
-  //   padding-bottom: 3rem;
-  // }
 }
 
 /* ANIMATIONS */
