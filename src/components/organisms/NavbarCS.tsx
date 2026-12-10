@@ -26,7 +26,7 @@ const NavbarCS = () => {
             {/* Icon on mobile, text on desktop */}
             <NavLink to="/cs-portfolio" className="navbar-link-home">Return to <br /> CS Homepage</NavLink>
             <NavLink to="/cs-portfolio" className="navbar-icon-home">
-                <HomeFilledIcon></HomeFilledIcon>
+                <HomeFilledIcon sx={{width: "100%", height: "auto"}}></HomeFilledIcon>
             </NavLink>
 
             </ThemeProvider>

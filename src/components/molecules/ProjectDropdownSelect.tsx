@@ -18,6 +18,8 @@ export default function ProjectDropdownSelect() {
 
 
   function renderSwitch(selected: string) {
+    var e = document.getElementById("project-dropdown-container")!;
+    e.style.marginBottom = "1rem";
     switch(selected) {
       case "webdev":
         console.log("Showing webdev projects");
@@ -70,7 +72,7 @@ export default function ProjectDropdownSelect() {
   });
 
   return (
-    <Box sx={{ mt: 0, mx: "auto", mb: "100vh", pt: 2, px: 3, borderColor: "#165057", borderStyle: "solid", borderWidth: "0.15rem" }}>
+    <Box id="project-dropdown-container" sx={{ mt: 0, mx: "auto", mb: "100vh", pt: 2, px: 3, borderColor: "#165057", borderStyle: "solid", borderWidth: "0.15rem" }}>
       <FormControl id="project-dropdown-formcontrol"
           sx={{ width: "14rem", height: "2rem" }}>
         <InputLabel id="project-select-label" htmlFor="project-select">Choose a field...</InputLabel>

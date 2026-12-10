@@ -22,8 +22,8 @@ import CrossStitch01 from "../../assets/extras/cross-stitch_01.jpg";
 import CrossStitch02 from "../../assets/extras/cross-stitch_02.jpg";
 import { NavLink } from 'react-router-dom';
 const hobbyPhotos = [
-  { src: CrossStitch01, width: 424, height: 386 },
-  { src: CrossStitch02, width: 462, height: 462 },
+  { src: CrossStitch01, alt: "A cross stitch of Dublin landmarks, stylized with bright colors" ,width: 424, height: 386 },
+  { src: CrossStitch02, alt: "A cross stitch of a Japanese shinto shrine on an island in a lake. Cherry blossoms follow the curve of the top and bottom of the frame", width: 462, height: 462 },
 ];
 
 function Extras() {
@@ -51,7 +51,7 @@ function Extras() {
         <ThemeProvider theme={csLight}>
 
 			<Box className="extras-container">
-				<Typography className="cs-page-title">
+				<Typography variant="h1" className="cs-page-title">
 					Extra Content
 				</Typography>
 
@@ -59,7 +59,7 @@ function Extras() {
 					<Typography variant="h2" className="rotated">Certificates</Typography>
 					<Box className="extras-content">
 						<Box className="extras-img-text">
-							<img src={DatacampLogo} height="50" width="auto"></img>
+							<img alt="Datacamp logo" src={DatacampLogo} height="50" width="auto"></img>
 							<Box className="extras-text">
 								<Typography className="h3">Datacamp</Typography>
 								<Typography className="subtitle">Introduction to SQL</Typography>
@@ -68,7 +68,7 @@ function Extras() {
 						</Box>
 						<Box className="extras-img-text">
 							<a className="extras-img-text" href="https://www.hackerrank.com/profile/ZachMc21">
-								<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Cib-hackerrank_%28CoreUI_Icons_v1.0.0%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" height="50" width="auto"></img>
+								<img alt="Hacker Rank logo" src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Cib-hackerrank_%28CoreUI_Icons_v1.0.0%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" height="50" width="auto"></img>
 								<Box className="extras-text">
 									<Typography className="h3">HackerRank</Typography>
 									<Typography className="subtitle">Coming soon</Typography>
@@ -77,7 +77,7 @@ function Extras() {
 						</Box>
 						<Box className="extras-img-text">
 							<a className="extras-img-text" href="https://www.freecodecamp.org/Zach-Mc-21">
-								<img src={FreeCodeCampLogo} height="50" width="auto"></img>
+								<img alt="Free Code Camp logo" src={FreeCodeCampLogo} height="50" width="auto"></img>
 								<Box className="extras-text">
 									<Typography className="h3">FreeCodeCamp</Typography>
 									<Typography className="subtitle">Coming soon</Typography>
@@ -92,7 +92,7 @@ function Extras() {
 					<Box className="extras-content">
 						<Box className="extras-img-text">
 							<a className="extras-img-text" href="highgrade.mines.edu">
-								<img src={HighGradeLogo} height="50" width="auto" ></img>
+								<img alt="High Grade logo" src={HighGradeLogo} height="50" width="auto" ></img>
 								
 								<Box className="extras-text">
 									<Typography className="h3">High Grade</Typography>
@@ -149,7 +149,7 @@ function Extras() {
 					<Typography variant="h2" className="rotated">High School</Typography>
 					<Box className="extras-content">
 						<Box className="extras-img-text">
-							<img src={CyberPatriotLogo} height="50px" width="auto"></img>
+							<img alt="Cyber Patriot logo" src={CyberPatriotLogo} height="50px" width="auto"></img>
 							<Box className="extras-text">
 								<Typography className="h3">AFA CyberPatriot</Typography>
 								<Typography className="subtitle">Grades 8th-12th</Typography>
